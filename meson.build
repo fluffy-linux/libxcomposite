@@ -67,6 +67,7 @@ lib = library(
   include_directories: 'include',
   dependencies: [dep_compositeproto, dep_xproto, dep_libx11, dep_libxfixes],
   version: '1.0.0',
+  darwin_versions: [ '2.0.0', '2.0.0' ],
   install: true,
 )
 
